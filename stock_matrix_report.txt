@@ -1,0 +1,9 @@
+===== STOCK MATRIX REPORT =====
+
+ProductID | Quantity
+1 | 10
+2 | 50
+3 | 3
+4 | 3
+
+Report Completed

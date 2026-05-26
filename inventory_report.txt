@@ -1,0 +1,8 @@
+===== INVENTORY REPORT =====
+
+1 | Laptop | 10 | 55000.0
+2 | Rice | 50 | 100.0
+3 | headphone | 3 | 1500.0
+4 | headphone | 3 | 2000.0
+
+Report Completed
