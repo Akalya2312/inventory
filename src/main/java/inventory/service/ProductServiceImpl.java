@@ -293,7 +293,7 @@ public class ProductServiceImpl implements ProductService {
 
             try (FileWriter fw = new FileWriter("products.txt")) {
 
-                for (Product p : products) {
+               for (Product p : products) {
 
                     fw.write(
                             p.getProductId() + "," +
